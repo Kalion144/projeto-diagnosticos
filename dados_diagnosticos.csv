@@ -1,0 +1,1001 @@
+idade,sexo,escolaridade,horas_redes_sociais,confia_internet_saude,confia_medico,num_autodiagnosticos_ano,consulta_medico_regularmente,fonte_principal,nivel_ansiedade,diagnostico_incorreto
+56,M,Superior,3.8,1,5,14,1,Google,9,0
+69,M,Fundamental,11.9,7,7,12,0,Redes Sociais,6,1
+46,F,Medio,5.8,10,7,12,0,Medico,7,1
+32,F,Superior,1.5,1,10,6,1,Medico,5,0
+60,F,Superior,8.7,2,8,10,0,Medico,7,0
+25,F,Medio,3.9,9,6,9,1,Familia/Amigos,2,0
+38,F,Medio,12.0,0,1,1,1,Redes Sociais,9,0
+56,M,Fundamental,11.8,10,7,3,1,Redes Sociais,9,1
+36,F,Superior,7.9,1,6,8,1,Google,0,0
+40,F,Fundamental,1.6,6,7,5,0,Google,5,1
+28,F,Medio,8.2,9,2,7,0,Medico,0,1
+28,M,Superior,1.1,1,6,1,1,Google,8,0
+41,F,Fundamental,0.4,5,9,6,1,Google,1,0
+70,F,Superior,9.9,2,8,5,1,Redes Sociais,10,0
+53,M,Superior,2.5,3,2,12,0,Google,1,1
+57,F,Fundamental,4.5,10,9,13,0,Medico,6,1
+41,M,Superior,11.7,7,5,8,1,Medico,1,0
+20,M,Medio,4.0,2,1,6,0,Medico,9,1
+39,M,Superior,3.6,9,1,0,1,Google,7,0
+70,M,Medio,11.0,5,4,13,0,Familia/Amigos,5,1
+19,M,Superior,1.3,0,4,7,1,Redes Sociais,6,0
+41,F,Medio,9.1,6,6,10,1,Redes Sociais,6,1
+61,M,Superior,11.9,7,1,9,1,Google,5,1
+47,M,Superior,10.8,10,10,14,0,Google,9,1
+55,F,Medio,7.8,7,6,2,1,Medico,10,1
+19,M,Superior,3.8,2,4,13,1,Familia/Amigos,8,1
+38,F,Medio,3.1,9,5,1,1,Redes Sociais,8,0
+50,F,Fundamental,9.8,0,7,11,1,Medico,6,0
+29,F,Fundamental,10.6,8,9,2,1,Google,8,0
+39,M,Medio,6.3,5,3,10,1,Google,9,0
+61,M,Medio,2.9,10,6,5,1,Redes Sociais,2,0
+42,M,Superior,1.4,8,5,12,0,Familia/Amigos,2,1
+66,F,Fundamental,1.0,6,9,13,0,Redes Sociais,0,0
+44,M,Superior,8.6,0,1,2,0,Google,4,1
+59,M,Fundamental,5.0,0,7,9,1,Medico,3,0
+45,M,Superior,10.9,5,9,15,1,Medico,1,0
+33,F,Superior,8.9,4,8,4,1,Medico,8,0
+32,F,Medio,2.3,8,4,5,0,Medico,2,1
+64,M,Superior,7.4,1,9,7,0,Redes Sociais,7,1
+68,M,Fundamental,5.2,7,3,6,1,Redes Sociais,5,1
+61,M,Superior,6.9,10,5,13,1,Medico,4,1
+69,M,Medio,8.9,4,7,10,0,Redes Sociais,0,1
+20,F,Superior,9.7,1,10,7,1,Medico,3,0
+54,F,Fundamental,10.1,9,2,2,0,Google,2,1
+68,F,Medio,3.0,10,9,3,0,Medico,0,1
+24,F,Superior,0.4,10,10,15,1,Google,4,1
+38,M,Medio,8.9,5,10,15,0,Google,5,1
+26,M,Fundamental,1.3,9,0,5,1,Google,1,1
+56,M,Fundamental,3.8,7,3,10,0,Google,2,1
+35,F,Medio,0.0,3,3,6,0,Familia/Amigos,10,1
+21,M,Medio,8.2,1,0,8,0,Medico,5,1
+42,F,Fundamental,2.0,10,8,12,1,Medico,3,0
+31,F,Medio,7.9,4,2,0,1,Medico,8,1
+67,M,Fundamental,11.9,1,4,12,1,Redes Sociais,4,0
+26,M,Superior,0.9,1,5,14,0,Medico,3,1
+43,M,Fundamental,0.9,5,7,7,0,Redes Sociais,1,1
+70,F,Medio,4.1,10,5,7,1,Google,5,1
+19,M,Fundamental,10.4,9,2,5,1,Google,9,1
+37,F,Medio,2.6,8,5,3,1,Redes Sociais,1,0
+45,M,Superior,4.3,3,0,2,0,Medico,6,0
+64,F,Medio,0.8,5,3,10,1,Medico,2,1
+24,F,Fundamental,9.2,6,5,2,1,Google,8,1
+61,M,Superior,4.9,10,6,5,0,Redes Sociais,10,1
+25,F,Superior,9.1,5,10,12,1,Medico,4,0
+64,F,Fundamental,10.8,7,10,7,0,Medico,7,1
+52,M,Superior,2.8,3,9,6,1,Familia/Amigos,10,0
+31,F,Superior,9.7,0,2,10,1,Medico,5,0
+34,M,Fundamental,0.7,6,8,0,1,Redes Sociais,9,1
+53,F,Superior,10.8,2,6,10,1,Redes Sociais,7,1
+67,M,Superior,7.8,5,0,15,0,Google,10,1
+57,M,Medio,10.5,1,1,5,1,Medico,2,1
+21,F,Fundamental,0.0,8,0,6,0,Medico,2,1
+19,F,Fundamental,2.0,0,10,11,0,Redes Sociais,4,0
+23,F,Superior,4.7,5,8,6,1,Redes Sociais,10,0
+59,F,Superior,4.6,5,8,8,1,Redes Sociais,9,0
+21,F,Superior,2.7,4,6,10,1,Familia/Amigos,2,0
+46,M,Medio,4.6,4,9,10,0,Redes Sociais,7,0
+35,F,Medio,1.5,0,2,9,1,Medico,9,0
+43,M,Medio,5.0,9,4,4,1,Medico,7,1
+61,M,Medio,9.6,4,3,0,0,Redes Sociais,1,0
+51,F,Fundamental,5.7,1,6,1,0,Medico,3,1
+27,M,Superior,0.2,6,8,14,0,Medico,9,0
+53,M,Medio,5.1,2,1,3,0,Redes Sociais,0,1
+31,M,Superior,0.3,3,7,4,1,Google,3,0
+48,M,Medio,11.6,2,8,8,1,Familia/Amigos,10,1
+65,F,Fundamental,1.5,2,9,10,1,Redes Sociais,3,0
+32,M,Fundamental,8.5,3,9,14,1,Medico,9,1
+25,F,Medio,11.7,4,8,0,0,Familia/Amigos,8,1
+31,F,Superior,9.9,0,9,2,1,Google,2,0
+40,M,Fundamental,8.4,3,6,15,1,Google,1,1
+57,F,Superior,10.1,10,8,4,1,Google,8,0
+38,F,Medio,11.8,7,8,15,0,Medico,8,1
+33,F,Superior,7.5,9,2,15,1,Google,0,1
+62,M,Medio,6.7,6,3,2,0,Medico,5,1
+35,F,Superior,7.5,8,1,3,0,Google,9,1
+64,F,Superior,6.4,4,9,14,1,Google,7,1
+70,F,Medio,7.6,9,2,13,0,Redes Sociais,2,1
+41,M,Fundamental,5.4,3,10,2,1,Redes Sociais,10,0
+43,F,Superior,2.6,7,10,3,1,Medico,8,0
+42,M,Superior,1.4,8,4,13,1,Google,1,0
+62,M,Fundamental,0.8,6,4,14,0,Google,5,1
+58,M,Superior,3.2,6,5,15,0,Medico,0,1
+46,M,Superior,0.6,4,6,12,0,Redes Sociais,6,1
+32,M,Superior,6.8,3,6,12,1,Redes Sociais,2,1
+62,M,Superior,3.4,9,0,14,0,Medico,6,0
+18,F,Superior,9.9,0,1,14,0,Google,3,1
+42,M,Medio,0.9,9,8,0,0,Medico,8,0
+24,F,Medio,2.7,9,9,11,0,Redes Sociais,4,1
+26,F,Medio,8.8,6,1,7,1,Medico,2,1
+41,M,Superior,7.2,0,5,3,1,Familia/Amigos,7,0
+18,F,Superior,0.8,0,10,6,0,Redes Sociais,5,0
+61,F,Medio,10.5,4,10,1,1,Google,1,1
+25,F,Superior,10.5,8,0,1,1,Redes Sociais,2,0
+41,F,Superior,4.0,5,2,5,1,Familia/Amigos,7,1
+28,M,Medio,4.1,2,1,13,1,Redes Sociais,9,1
+68,F,Medio,11.9,2,2,1,1,Medico,6,0
+34,M,Medio,7.5,6,4,14,1,Google,9,1
+25,F,Fundamental,6.4,5,10,14,0,Redes Sociais,5,1
+52,F,Medio,10.1,8,9,5,1,Redes Sociais,0,0
+52,M,Fundamental,3.4,5,5,10,1,Redes Sociais,8,1
+50,F,Fundamental,5.2,4,8,14,0,Familia/Amigos,2,0
+22,F,Medio,3.2,9,10,1,0,Familia/Amigos,4,0
+59,F,Medio,9.5,6,9,3,1,Familia/Amigos,6,0
+56,M,Fundamental,6.9,0,3,6,1,Medico,6,0
+58,F,Superior,7.9,6,6,7,1,Google,2,1
+45,M,Medio,3.0,2,5,14,1,Redes Sociais,3,0
+24,F,Superior,2.6,8,1,2,1,Redes Sociais,9,1
+26,M,Superior,5.9,5,9,13,1,Redes Sociais,6,0
+25,M,Fundamental,8.9,8,10,14,1,Medico,7,1
+29,F,Medio,6.3,4,10,12,1,Redes Sociais,1,0
+51,F,Fundamental,0.4,6,10,8,1,Redes Sociais,8,0
+50,M,Medio,10.4,3,7,1,1,Medico,6,0
+65,M,Medio,0.8,6,6,7,0,Google,7,0
+40,F,Medio,11.5,0,6,7,1,Medico,5,0
+41,M,Medio,0.3,6,7,15,1,Google,5,0
+54,F,Medio,8.3,7,10,12,0,Medico,8,1
+52,F,Fundamental,1.0,4,0,15,1,Google,3,1
+61,F,Superior,10.9,1,0,15,1,Google,10,0
+57,F,Medio,5.6,4,7,13,0,Redes Sociais,10,1
+39,M,Medio,1.7,5,3,3,1,Redes Sociais,4,0
+44,F,Medio,4.1,1,4,0,1,Redes Sociais,8,0
+52,M,Superior,2.0,5,7,12,1,Medico,0,0
+18,F,Fundamental,2.0,5,4,0,0,Medico,3,1
+52,M,Medio,11.4,0,9,1,1,Familia/Amigos,6,0
+54,F,Superior,5.3,0,3,13,1,Medico,10,1
+64,M,Medio,9.5,10,5,14,0,Familia/Amigos,8,1
+31,M,Superior,7.7,9,4,11,1,Redes Sociais,10,1
+20,F,Superior,8.1,2,6,13,1,Google,9,0
+18,F,Superior,1.6,9,9,8,0,Familia/Amigos,5,0
+22,F,Superior,2.8,9,6,12,1,Medico,7,1
+43,F,Superior,9.4,2,3,1,1,Google,8,0
+31,M,Superior,11.6,3,4,1,0,Redes Sociais,9,1
+56,F,Superior,3.2,1,2,5,0,Google,3,1
+44,M,Superior,3.3,8,3,6,0,Familia/Amigos,0,1
+26,M,Fundamental,5.7,9,3,12,0,Medico,7,1
+32,F,Fundamental,11.8,10,2,6,1,Google,1,1
+32,M,Medio,3.2,6,9,14,1,Redes Sociais,10,1
+43,M,Fundamental,4.9,6,4,15,0,Redes Sociais,0,1
+59,M,Medio,10.7,5,4,12,0,Google,6,1
+30,M,Medio,0.0,2,10,8,0,Google,9,0
+68,F,Medio,0.5,5,6,5,1,Redes Sociais,8,1
+49,F,Superior,7.2,7,3,13,0,Medico,10,1
+56,F,Superior,10.9,7,3,7,1,Redes Sociais,8,1
+66,F,Fundamental,2.9,10,8,10,1,Redes Sociais,2,1
+69,M,Medio,5.6,8,5,5,0,Redes Sociais,5,1
+49,M,Superior,5.4,0,3,1,1,Redes Sociais,6,0
+21,F,Fundamental,5.7,0,1,0,1,Medico,9,1
+47,F,Superior,7.5,2,5,4,1,Redes Sociais,8,0
+54,F,Medio,5.6,2,1,13,1,Familia/Amigos,1,1
+40,M,Medio,5.4,9,4,8,0,Google,7,1
+56,F,Superior,5.7,7,5,7,0,Familia/Amigos,6,1
+62,F,Medio,7.1,9,3,13,1,Google,3,1
+32,F,Superior,6.4,0,2,12,0,Medico,1,1
+60,M,Superior,10.2,1,6,3,0,Google,7,1
+46,M,Fundamental,0.6,1,1,4,0,Familia/Amigos,10,0
+53,M,Superior,10.0,2,10,12,0,Google,4,1
+30,M,Superior,10.1,5,5,4,1,Familia/Amigos,5,1
+49,M,Fundamental,3.4,0,3,5,0,Familia/Amigos,10,1
+24,M,Superior,5.6,1,5,2,1,Google,6,0
+68,M,Medio,5.3,0,3,4,1,Medico,9,0
+39,M,Medio,2.6,4,3,15,1,Redes Sociais,0,0
+45,F,Medio,4.8,6,3,1,0,Google,7,1
+19,F,Medio,0.5,7,8,9,1,Redes Sociais,3,0
+59,M,Superior,3.3,9,6,15,0,Google,8,1
+62,M,Superior,9.8,0,2,0,1,Google,0,0
+70,F,Medio,3.4,6,2,10,1,Redes Sociais,10,0
+23,M,Superior,9.8,4,5,0,1,Google,1,1
+45,M,Medio,6.4,9,5,15,1,Google,5,1
+45,M,Medio,10.6,0,3,9,1,Google,10,0
+61,F,Superior,6.9,2,8,6,0,Google,9,0
+61,F,Medio,0.4,6,3,1,1,Google,10,1
+37,F,Medio,8.1,9,8,3,1,Redes Sociais,0,1
+47,F,Superior,0.5,0,3,4,0,Google,3,1
+28,F,Medio,5.4,6,1,6,1,Google,7,0
+45,M,Fundamental,11.2,4,1,1,1,Redes Sociais,9,1
+42,F,Fundamental,2.0,0,4,13,1,Google,4,1
+56,M,Medio,4.7,0,3,5,1,Google,8,0
+50,M,Superior,8.8,0,6,0,1,Familia/Amigos,10,0
+18,F,Medio,10.6,10,10,6,0,Redes Sociais,10,1
+44,F,Superior,8.1,8,4,8,1,Redes Sociais,5,0
+69,M,Medio,3.1,10,5,4,0,Redes Sociais,0,0
+30,M,Medio,8.1,2,9,4,1,Medico,5,0
+58,M,Medio,3.6,4,3,3,0,Redes Sociais,5,0
+20,F,Medio,8.6,10,1,15,0,Google,5,1
+56,F,Superior,11.4,9,9,15,1,Google,7,1
+23,F,Superior,8.7,8,8,2,1,Google,5,0
+25,F,Medio,10.4,5,9,8,0,Medico,4,1
+44,F,Fundamental,0.0,8,6,4,1,Medico,10,0
+26,M,Fundamental,8.6,7,3,7,0,Familia/Amigos,1,1
+54,F,Fundamental,10.0,7,2,8,0,Google,3,1
+50,M,Superior,0.5,0,9,4,1,Google,9,0
+68,M,Medio,10.5,8,2,9,1,Medico,4,1
+59,M,Medio,3.1,5,8,8,0,Medico,9,0
+61,F,Medio,8.0,8,4,1,0,Redes Sociais,3,1
+41,F,Fundamental,9.6,2,2,8,0,Google,1,1
+32,F,Medio,8.0,2,4,10,0,Google,6,1
+49,M,Medio,1.1,5,1,3,1,Medico,9,0
+49,M,Medio,7.2,8,10,5,1,Redes Sociais,9,1
+41,M,Medio,6.6,6,3,15,0,Medico,1,1
+58,M,Superior,10.8,2,9,5,1,Medico,0,0
+69,M,Fundamental,4.9,2,1,5,1,Google,4,0
+66,M,Superior,3.9,1,1,1,0,Google,0,1
+66,F,Medio,9.0,8,7,6,1,Medico,0,1
+69,F,Superior,5.0,2,0,12,1,Redes Sociais,0,0
+29,F,Medio,7.8,10,6,5,0,Redes Sociais,5,1
+56,F,Superior,7.8,4,4,10,0,Redes Sociais,8,0
+19,M,Superior,10.7,8,10,13,1,Google,9,1
+20,M,Medio,7.2,7,7,0,1,Medico,10,0
+66,F,Medio,6.0,1,0,1,0,Google,0,1
+54,M,Medio,1.7,2,10,6,0,Familia/Amigos,4,0
+66,F,Medio,1.4,1,6,0,1,Redes Sociais,8,0
+34,F,Fundamental,1.9,7,4,14,1,Redes Sociais,8,1
+66,F,Medio,2.1,5,3,0,1,Medico,0,0
+19,M,Medio,7.7,5,6,0,1,Google,7,0
+19,F,Medio,8.9,8,9,7,0,Medico,0,1
+45,F,Superior,6.4,7,1,3,1,Redes Sociais,7,1
+40,F,Superior,9.9,3,0,3,1,Familia/Amigos,0,1
+54,M,Superior,11.9,3,0,12,1,Familia/Amigos,4,0
+49,M,Medio,9.8,8,10,1,0,Google,7,1
+50,F,Medio,8.3,0,0,10,1,Google,5,0
+18,M,Medio,6.4,1,4,10,1,Familia/Amigos,8,1
+36,M,Medio,5.4,1,9,10,1,Redes Sociais,0,1
+19,M,Superior,1.0,5,6,15,1,Medico,8,0
+70,M,Medio,4.8,3,1,0,0,Google,0,1
+61,M,Superior,10.9,10,9,11,1,Medico,9,1
+43,M,Medio,9.7,9,7,9,1,Google,9,0
+49,M,Medio,2.6,2,3,8,1,Google,2,0
+23,M,Medio,5.6,2,2,6,1,Redes Sociais,0,0
+49,M,Medio,9.8,2,9,3,1,Google,2,0
+21,M,Medio,0.8,5,10,11,0,Medico,10,0
+28,F,Medio,4.6,7,7,5,1,Google,1,0
+34,F,Fundamental,10.2,10,1,13,0,Redes Sociais,1,1
+55,M,Medio,4.8,6,10,15,0,Redes Sociais,8,1
+41,F,Fundamental,0.9,3,10,1,0,Google,7,1
+22,F,Medio,6.5,10,2,6,1,Familia/Amigos,0,1
+69,M,Medio,10.3,3,2,1,1,Familia/Amigos,3,0
+51,M,Medio,7.1,10,9,9,1,Medico,0,1
+23,M,Superior,2.7,9,10,7,1,Medico,0,0
+39,F,Fundamental,4.6,10,0,7,1,Redes Sociais,3,1
+28,F,Superior,5.4,10,5,0,0,Redes Sociais,1,0
+65,M,Medio,7.0,10,1,12,1,Familia/Amigos,2,1
+33,M,Medio,9.1,1,0,7,0,Familia/Amigos,10,0
+50,M,Superior,1.2,0,1,1,0,Redes Sociais,8,1
+26,F,Fundamental,10.7,8,5,5,1,Google,1,0
+23,F,Medio,0.1,1,3,12,0,Medico,3,0
+33,F,Medio,4.4,7,5,0,0,Medico,0,1
+46,F,Medio,0.3,8,8,4,1,Google,1,0
+20,M,Medio,4.7,3,9,10,1,Redes Sociais,4,0
+37,M,Medio,6.3,7,9,6,1,Redes Sociais,9,0
+53,M,Superior,6.1,8,7,12,1,Redes Sociais,0,1
+36,M,Medio,2.0,9,0,9,1,Google,10,1
+43,F,Medio,7.7,9,7,0,1,Redes Sociais,6,1
+20,F,Medio,0.5,4,8,14,0,Medico,3,0
+36,M,Superior,9.1,6,5,1,1,Google,5,1
+37,M,Fundamental,11.4,9,9,6,1,Redes Sociais,7,1
+49,F,Medio,4.1,3,4,5,1,Redes Sociais,5,1
+24,M,Medio,6.2,0,5,2,1,Familia/Amigos,1,0
+69,F,Superior,4.5,2,5,13,0,Google,0,1
+58,M,Medio,0.1,4,8,9,0,Google,7,1
+50,M,Medio,4.6,2,3,1,1,Google,7,0
+57,M,Medio,9.5,10,1,9,0,Google,8,0
+56,M,Medio,7.2,6,10,3,1,Familia/Amigos,5,0
+35,M,Medio,1.2,8,10,2,0,Redes Sociais,0,0
+57,M,Medio,10.2,5,8,6,1,Familia/Amigos,8,1
+18,M,Superior,6.4,9,1,7,1,Medico,2,1
+28,F,Superior,10.1,0,9,1,0,Familia/Amigos,10,1
+45,F,Medio,7.0,6,8,9,0,Medico,5,1
+42,F,Superior,6.7,2,1,6,1,Familia/Amigos,9,0
+67,F,Medio,1.3,4,7,7,1,Google,9,0
+40,F,Medio,2.0,9,8,5,1,Google,10,0
+48,M,Fundamental,11.7,3,9,5,0,Google,8,1
+47,M,Superior,2.7,9,8,9,1,Familia/Amigos,10,1
+59,F,Fundamental,11.7,4,9,0,1,Medico,2,0
+52,M,Medio,6.4,4,8,3,0,Google,4,1
+24,F,Fundamental,1.6,5,1,13,1,Familia/Amigos,4,0
+33,F,Medio,1.2,9,3,0,0,Google,9,1
+43,M,Medio,2.5,9,6,3,0,Medico,6,1
+65,M,Fundamental,11.1,10,1,1,0,Google,3,1
+69,M,Fundamental,5.0,5,0,10,0,Google,10,1
+66,F,Fundamental,4.7,7,2,12,0,Familia/Amigos,3,1
+19,M,Medio,3.8,7,3,4,1,Redes Sociais,6,0
+18,F,Superior,1.8,10,7,9,0,Google,8,1
+65,F,Medio,5.9,8,5,13,0,Familia/Amigos,10,1
+29,F,Medio,1.6,7,10,8,0,Google,3,0
+22,M,Superior,10.0,10,1,10,1,Medico,3,1
+54,M,Fundamental,4.4,1,8,14,1,Google,5,1
+49,F,Medio,4.5,9,1,11,1,Google,5,1
+26,M,Superior,5.7,10,4,9,1,Medico,6,1
+58,M,Medio,5.3,0,3,2,1,Familia/Amigos,0,0
+52,M,Medio,11.9,9,6,7,0,Redes Sociais,10,1
+36,F,Medio,6.5,1,7,2,1,Google,2,1
+65,F,Medio,1.1,1,4,5,1,Redes Sociais,8,0
+33,M,Medio,7.3,2,9,15,1,Redes Sociais,5,1
+20,F,Fundamental,1.8,9,4,3,0,Familia/Amigos,5,1
+37,M,Fundamental,0.4,6,1,7,1,Familia/Amigos,4,1
+41,M,Fundamental,11.6,1,7,10,0,Google,10,1
+50,M,Superior,9.3,0,1,5,1,Redes Sociais,2,0
+41,M,Superior,11.8,5,9,7,1,Redes Sociais,10,0
+69,F,Fundamental,5.7,8,5,0,0,Redes Sociais,4,1
+28,F,Fundamental,6.4,2,7,5,1,Medico,0,0
+66,F,Superior,2.0,5,5,0,0,Medico,2,1
+25,M,Fundamental,3.0,2,3,0,1,Google,3,1
+53,M,Medio,10.1,0,3,7,1,Google,4,0
+55,M,Superior,4.3,4,5,15,0,Medico,9,1
+57,F,Medio,9.9,9,3,14,0,Redes Sociais,8,1
+37,M,Superior,8.5,10,7,6,1,Medico,3,1
+52,F,Superior,2.1,3,8,2,0,Redes Sociais,2,1
+65,F,Medio,6.1,6,0,5,0,Google,9,1
+42,F,Fundamental,8.1,5,3,14,0,Familia/Amigos,0,1
+52,F,Medio,2.8,9,3,8,1,Google,9,1
+42,F,Superior,10.0,6,1,6,1,Medico,5,1
+46,F,Superior,6.5,4,5,11,0,Redes Sociais,6,1
+35,M,Superior,2.0,3,2,2,0,Redes Sociais,9,1
+63,M,Fundamental,7.0,6,6,13,0,Familia/Amigos,7,0
+35,F,Superior,12.0,6,10,13,0,Google,0,1
+19,F,Superior,1.8,5,10,12,1,Google,3,0
+52,M,Medio,9.8,7,4,5,1,Familia/Amigos,10,1
+33,F,Superior,2.5,3,3,10,0,Medico,4,0
+58,F,Superior,9.4,9,4,3,0,Redes Sociais,1,1
+53,M,Superior,8.8,4,7,13,0,Google,0,1
+50,F,Medio,3.6,3,2,12,1,Medico,7,0
+21,F,Medio,3.9,0,6,2,1,Google,5,0
+50,F,Fundamental,9.5,7,5,8,1,Google,4,0
+31,M,Medio,5.5,0,0,9,0,Redes Sociais,8,1
+38,M,Medio,8.8,4,6,1,0,Familia/Amigos,10,1
+65,M,Superior,1.8,5,6,0,0,Google,10,0
+37,F,Superior,10.2,5,0,14,0,Redes Sociais,1,1
+25,F,Superior,8.5,4,8,13,1,Medico,9,0
+24,M,Fundamental,10.9,2,5,15,1,Google,7,1
+20,F,Medio,1.6,4,1,1,1,Medico,10,0
+34,F,Fundamental,7.1,7,4,6,1,Familia/Amigos,9,1
+50,F,Superior,7.2,1,10,9,0,Redes Sociais,8,0
+65,F,Superior,4.2,5,3,0,1,Redes Sociais,0,0
+29,F,Superior,5.5,8,6,5,0,Redes Sociais,6,0
+68,M,Medio,0.5,7,7,13,0,Redes Sociais,7,1
+39,F,Superior,9.0,10,10,6,1,Familia/Amigos,2,1
+39,M,Superior,6.6,7,10,8,0,Redes Sociais,3,1
+63,F,Medio,0.7,7,0,14,1,Familia/Amigos,2,0
+47,M,Superior,8.2,6,4,13,0,Google,6,1
+55,F,Medio,5.6,7,2,7,1,Medico,8,0
+55,M,Medio,0.4,5,0,5,1,Google,2,0
+62,F,Medio,11.6,1,2,2,0,Medico,5,1
+68,M,Medio,11.4,1,5,7,1,Redes Sociais,7,0
+25,F,Medio,6.2,7,6,6,0,Google,5,1
+44,M,Medio,1.1,10,7,2,1,Redes Sociais,1,1
+44,F,Medio,9.1,0,10,8,1,Medico,6,0
+51,M,Medio,5.9,5,3,11,1,Medico,1,0
+38,M,Medio,3.6,5,2,1,1,Google,1,1
+47,F,Medio,5.9,10,4,2,0,Familia/Amigos,1,0
+50,F,Medio,6.3,3,8,1,1,Google,10,1
+45,M,Medio,6.8,10,5,12,1,Google,0,0
+64,F,Fundamental,5.3,10,8,0,1,Redes Sociais,10,0
+50,M,Medio,7.3,9,5,3,0,Redes Sociais,0,1
+22,M,Fundamental,11.0,2,1,4,1,Google,6,1
+65,M,Medio,4.3,10,4,12,1,Google,4,1
+36,F,Superior,8.7,2,10,5,0,Medico,10,0
+21,M,Medio,10.7,0,8,4,1,Familia/Amigos,2,0
+52,M,Medio,5.5,2,7,0,0,Medico,0,1
+66,F,Superior,5.3,3,6,2,1,Google,10,0
+34,F,Superior,7.2,10,0,0,1,Medico,9,1
+61,F,Superior,7.1,10,3,10,1,Medico,5,1
+45,F,Superior,9.7,4,6,4,1,Redes Sociais,10,0
+47,M,Fundamental,5.7,2,10,4,1,Medico,0,0
+46,M,Fundamental,12.0,5,6,15,0,Medico,8,1
+63,M,Medio,0.7,10,5,11,0,Google,1,0
+70,M,Medio,0.0,4,7,10,1,Medico,0,0
+23,F,Medio,7.7,2,10,12,0,Medico,6,1
+52,M,Medio,3.6,5,5,5,0,Redes Sociais,5,1
+58,M,Medio,2.9,5,9,7,1,Redes Sociais,5,0
+54,F,Superior,3.7,7,2,9,0,Familia/Amigos,4,1
+41,M,Superior,3.1,1,3,15,0,Familia/Amigos,10,1
+46,M,Medio,0.4,0,2,11,1,Redes Sociais,3,0
+66,M,Superior,11.7,3,0,0,0,Medico,10,1
+63,M,Medio,2.6,6,9,3,1,Redes Sociais,3,0
+70,M,Superior,8.8,10,4,9,1,Redes Sociais,2,0
+48,M,Fundamental,9.2,9,0,15,1,Redes Sociais,9,1
+52,F,Superior,11.2,2,0,10,0,Google,7,1
+50,F,Superior,0.4,2,1,0,1,Medico,6,0
+69,M,Medio,10.5,4,3,8,1,Redes Sociais,8,1
+38,M,Fundamental,6.3,4,5,10,1,Redes Sociais,0,0
+49,F,Medio,7.6,9,7,6,0,Familia/Amigos,6,1
+40,M,Fundamental,7.7,2,2,6,1,Medico,9,1
+50,M,Fundamental,9.8,8,0,11,1,Medico,3,1
+20,M,Medio,4.0,3,2,4,1,Medico,6,0
+35,F,Medio,8.8,2,2,6,1,Redes Sociais,0,1
+42,M,Superior,6.3,10,4,11,1,Medico,4,1
+59,F,Superior,9.5,1,10,14,1,Medico,2,0
+48,M,Medio,11.9,9,3,1,0,Familia/Amigos,4,1
+20,F,Medio,2.4,10,3,13,1,Medico,3,0
+57,F,Fundamental,11.9,8,8,12,0,Redes Sociais,1,1
+63,M,Superior,1.1,3,6,3,1,Google,10,0
+41,F,Medio,0.0,2,3,13,0,Redes Sociais,3,0
+67,M,Superior,0.5,6,2,13,1,Redes Sociais,2,1
+49,F,Superior,4.1,7,5,15,0,Familia/Amigos,0,1
+64,M,Medio,7.6,10,2,6,1,Familia/Amigos,9,1
+39,M,Fundamental,0.8,1,5,15,1,Medico,7,0
+40,F,Superior,0.1,6,10,2,0,Medico,4,0
+19,M,Superior,11.2,4,10,1,0,Google,3,1
+44,M,Fundamental,9.9,10,8,9,0,Redes Sociais,9,1
+59,F,Medio,9.7,4,5,1,1,Familia/Amigos,4,0
+19,M,Superior,10.6,2,3,12,1,Google,3,0
+43,M,Fundamental,8.4,4,4,0,1,Redes Sociais,2,1
+34,F,Superior,1.3,1,5,4,0,Medico,4,0
+57,F,Medio,4.8,3,10,11,1,Redes Sociais,3,0
+50,M,Fundamental,8.7,5,2,5,1,Familia/Amigos,0,1
+26,M,Superior,3.4,0,7,5,1,Google,2,0
+60,F,Medio,8.2,9,3,15,1,Google,9,1
+65,F,Medio,0.3,3,7,8,0,Medico,9,0
+56,M,Fundamental,3.7,5,9,3,0,Redes Sociais,7,0
+46,F,Fundamental,6.6,8,9,0,0,Google,6,1
+59,M,Medio,7.6,10,2,5,0,Medico,1,1
+43,M,Medio,6.9,10,9,14,0,Google,0,0
+52,M,Medio,8.4,1,6,4,0,Google,2,0
+67,M,Superior,0.1,10,10,9,0,Google,4,0
+42,M,Medio,1.2,6,8,5,1,Redes Sociais,9,0
+41,F,Fundamental,10.4,5,3,2,1,Medico,10,1
+30,F,Medio,8.2,1,7,1,1,Redes Sociais,0,0
+24,F,Superior,1.4,7,2,5,1,Redes Sociais,2,0
+53,F,Superior,10.1,6,6,12,0,Google,2,1
+62,M,Medio,2.9,10,2,0,1,Medico,4,1
+37,M,Medio,5.7,4,6,6,0,Redes Sociais,2,0
+18,M,Medio,1.7,4,10,6,1,Familia/Amigos,8,0
+25,M,Superior,8.5,6,9,9,0,Medico,0,0
+63,F,Superior,8.0,8,9,12,1,Google,3,0
+33,M,Superior,2.5,10,10,6,0,Medico,9,0
+31,M,Superior,10.4,8,10,14,0,Redes Sociais,9,1
+29,F,Superior,4.8,8,5,11,1,Medico,3,1
+68,F,Fundamental,3.5,5,1,10,0,Google,0,1
+40,F,Medio,1.8,9,10,9,1,Redes Sociais,1,0
+32,F,Fundamental,3.2,5,2,0,1,Redes Sociais,10,1
+45,M,Medio,0.3,2,5,14,1,Google,0,0
+51,M,Superior,7.0,0,3,3,1,Google,5,0
+19,F,Medio,10.1,6,5,12,1,Redes Sociais,2,0
+49,M,Medio,6.6,3,0,6,0,Medico,6,1
+40,M,Fundamental,2.6,0,9,15,1,Medico,4,1
+39,M,Medio,0.4,7,0,10,1,Familia/Amigos,8,0
+68,F,Medio,2.6,5,2,8,1,Medico,6,0
+42,M,Medio,5.0,5,7,4,0,Redes Sociais,3,1
+39,F,Medio,9.1,1,7,12,1,Familia/Amigos,4,0
+39,M,Medio,2.3,0,10,1,1,Google,4,0
+66,M,Medio,8.6,1,3,6,1,Google,10,0
+69,M,Fundamental,10.4,3,5,9,1,Redes Sociais,4,1
+59,F,Fundamental,5.4,1,7,0,0,Familia/Amigos,9,0
+23,M,Medio,9.9,0,6,15,0,Familia/Amigos,8,1
+32,F,Medio,6.7,6,10,6,1,Redes Sociais,9,1
+60,F,Superior,7.6,10,6,5,1,Medico,2,0
+54,F,Medio,6.3,10,3,6,1,Redes Sociais,5,0
+50,M,Medio,5.6,7,8,15,0,Google,7,1
+25,M,Superior,2.8,5,9,13,1,Google,10,1
+70,M,Fundamental,3.6,3,5,12,1,Medico,8,1
+61,M,Medio,3.5,5,10,9,1,Medico,6,1
+61,F,Superior,6.8,2,2,2,1,Redes Sociais,2,1
+22,F,Medio,1.4,7,4,14,0,Google,0,0
+56,F,Medio,11.0,9,4,2,1,Google,3,1
+21,M,Superior,8.6,1,4,6,0,Google,5,1
+23,F,Superior,4.8,4,7,12,1,Familia/Amigos,2,0
+62,M,Medio,1.9,0,8,1,0,Redes Sociais,0,0
+49,F,Medio,10.6,5,8,0,1,Google,5,0
+69,M,Medio,9.9,1,5,8,0,Medico,0,1
+47,M,Medio,8.7,3,5,8,1,Google,8,1
+64,F,Medio,3.3,5,8,6,1,Familia/Amigos,10,0
+52,F,Medio,4.8,9,3,6,1,Redes Sociais,0,0
+57,F,Medio,1.2,10,5,2,0,Google,5,1
+69,F,Medio,2.3,7,3,9,0,Redes Sociais,0,1
+33,M,Superior,9.4,7,10,15,0,Google,6,1
+30,F,Superior,8.6,10,0,14,1,Redes Sociais,2,1
+67,F,Fundamental,7.1,5,6,1,0,Google,5,0
+59,F,Medio,10.7,3,9,10,1,Medico,6,0
+47,M,Medio,7.0,7,10,6,1,Medico,0,0
+36,M,Medio,5.6,7,5,8,1,Google,0,0
+34,F,Superior,4.1,9,8,0,1,Familia/Amigos,4,0
+36,M,Medio,11.3,0,6,12,1,Google,5,0
+45,F,Medio,1.0,3,6,13,0,Familia/Amigos,8,1
+43,M,Fundamental,11.2,3,1,3,1,Redes Sociais,0,1
+54,M,Fundamental,9.9,6,10,15,1,Medico,3,1
+43,M,Medio,1.6,10,8,5,0,Medico,9,1
+70,M,Medio,6.8,6,9,6,1,Medico,7,0
+40,F,Superior,10.4,10,8,9,1,Redes Sociais,9,1
+26,F,Medio,6.9,7,5,6,1,Medico,8,1
+29,F,Medio,10.9,10,2,9,0,Google,2,1
+70,M,Medio,11.3,4,0,1,1,Google,10,1
+18,F,Fundamental,5.1,6,3,13,0,Redes Sociais,1,1
+18,F,Superior,4.5,7,2,3,0,Medico,3,0
+64,F,Medio,11.2,8,0,4,1,Google,1,1
+51,M,Superior,8.1,2,2,13,1,Google,0,1
+49,M,Fundamental,1.4,2,3,11,1,Google,2,1
+65,M,Medio,0.5,3,7,0,0,Redes Sociais,6,0
+42,F,Medio,6.8,4,8,0,1,Medico,0,0
+57,F,Superior,11.2,9,2,9,1,Redes Sociais,1,0
+62,F,Fundamental,10.1,0,5,2,0,Redes Sociais,0,0
+70,M,Medio,8.1,6,9,14,1,Redes Sociais,7,1
+18,M,Superior,1.7,8,10,14,0,Redes Sociais,4,0
+33,F,Medio,3.1,7,4,9,1,Google,7,1
+56,M,Medio,10.5,4,5,2,1,Medico,2,0
+22,M,Fundamental,2.2,3,3,15,0,Redes Sociais,6,0
+39,M,Superior,3.3,6,9,11,0,Google,7,1
+46,M,Fundamental,1.6,4,5,7,0,Redes Sociais,5,1
+20,F,Superior,8.1,6,6,15,0,Google,6,0
+29,M,Superior,11.3,0,8,8,1,Familia/Amigos,1,1
+43,M,Medio,3.2,0,9,15,1,Redes Sociais,7,0
+33,M,Superior,5.7,9,6,14,0,Medico,4,1
+68,M,Fundamental,7.6,2,5,13,0,Google,6,1
+54,F,Medio,12.0,10,0,10,1,Redes Sociais,0,1
+39,F,Superior,1.3,1,1,11,1,Redes Sociais,4,0
+46,M,Superior,6.0,1,0,0,0,Google,0,1
+31,M,Medio,4.6,6,8,15,0,Familia/Amigos,7,0
+45,M,Medio,10.4,9,9,13,1,Google,3,1
+22,M,Fundamental,5.7,1,9,10,0,Google,3,1
+64,M,Fundamental,1.3,10,8,1,0,Familia/Amigos,1,1
+66,M,Fundamental,7.6,3,6,9,1,Familia/Amigos,4,0
+47,F,Medio,9.2,1,1,1,1,Redes Sociais,0,0
+63,M,Medio,0.0,5,5,14,1,Familia/Amigos,8,0
+69,F,Medio,10.3,7,10,3,1,Medico,4,0
+22,F,Medio,2.2,9,3,1,1,Familia/Amigos,5,0
+29,M,Medio,6.6,3,0,6,0,Google,1,1
+33,F,Medio,5.0,4,0,12,0,Medico,9,1
+43,F,Superior,8.6,3,4,14,0,Medico,9,1
+43,F,Medio,4.5,2,1,8,0,Google,0,1
+65,F,Superior,10.4,4,3,6,1,Google,3,1
+38,F,Superior,8.8,8,0,11,1,Google,6,1
+56,F,Fundamental,7.8,7,3,5,1,Medico,5,1
+53,M,Superior,9.6,7,10,15,1,Google,9,0
+50,F,Medio,9.0,7,5,14,0,Redes Sociais,0,1
+47,F,Medio,0.4,7,9,9,0,Google,0,1
+54,F,Medio,4.7,6,3,0,1,Google,7,1
+40,M,Medio,11.2,7,0,10,1,Redes Sociais,3,1
+27,F,Medio,1.5,10,6,9,1,Familia/Amigos,4,0
+22,M,Medio,8.8,7,1,8,1,Redes Sociais,6,0
+53,F,Medio,11.7,7,8,4,1,Google,7,0
+51,M,Superior,0.6,9,2,15,1,Redes Sociais,9,0
+69,M,Medio,8.2,6,7,10,0,Medico,6,1
+48,F,Superior,5.6,0,7,4,1,Medico,1,0
+27,F,Fundamental,7.0,3,2,5,1,Google,3,1
+36,M,Medio,1.0,3,3,8,0,Redes Sociais,9,1
+49,F,Superior,0.5,4,1,12,1,Medico,0,0
+18,M,Medio,8.0,9,3,7,0,Medico,9,1
+22,M,Fundamental,9.9,5,10,7,1,Medico,8,0
+62,M,Fundamental,9.4,3,10,13,0,Familia/Amigos,2,1
+21,M,Medio,6.5,1,10,7,1,Redes Sociais,2,0
+33,M,Superior,1.2,5,8,0,0,Google,9,1
+41,F,Medio,8.3,7,1,0,1,Redes Sociais,8,0
+33,M,Superior,2.9,7,2,7,0,Google,9,1
+19,M,Medio,10.9,6,10,4,0,Redes Sociais,2,0
+66,F,Medio,10.1,5,10,8,1,Medico,7,1
+45,M,Medio,8.5,1,3,1,1,Familia/Amigos,1,0
+49,F,Medio,11.4,6,4,15,0,Google,2,1
+44,F,Fundamental,0.4,10,0,8,0,Redes Sociais,1,1
+37,F,Superior,8.8,4,6,11,1,Medico,0,0
+41,M,Superior,4.0,5,9,13,1,Google,1,0
+29,M,Medio,10.9,9,6,7,1,Google,7,0
+67,M,Superior,3.2,7,8,8,0,Google,8,0
+52,F,Superior,8.7,7,3,3,1,Medico,1,0
+50,M,Superior,10.5,2,5,0,0,Redes Sociais,6,0
+50,F,Fundamental,0.5,6,10,0,0,Medico,4,1
+68,M,Medio,4.8,0,1,4,1,Redes Sociais,2,0
+60,F,Medio,9.1,0,3,1,1,Redes Sociais,8,0
+54,M,Medio,5.5,6,1,15,1,Redes Sociais,5,0
+29,M,Fundamental,3.2,9,9,13,0,Redes Sociais,10,1
+20,M,Superior,2.6,8,4,7,1,Redes Sociais,0,0
+18,F,Fundamental,1.6,6,6,9,1,Google,4,0
+50,F,Medio,10.3,9,0,10,1,Redes Sociais,6,1
+57,M,Superior,6.9,4,9,4,0,Google,3,0
+27,M,Superior,0.9,7,9,4,0,Redes Sociais,7,1
+60,F,Medio,4.6,1,6,1,0,Redes Sociais,9,0
+61,F,Superior,4.4,8,9,6,1,Google,4,0
+46,F,Fundamental,2.2,5,5,12,0,Google,8,1
+30,M,Fundamental,5.2,8,5,7,1,Google,8,0
+29,F,Medio,4.0,1,7,9,0,Redes Sociais,8,0
+48,M,Medio,4.1,2,7,12,1,Familia/Amigos,0,0
+63,F,Medio,8.9,7,5,0,0,Google,1,1
+19,M,Medio,2.7,0,2,1,1,Redes Sociais,2,0
+68,F,Fundamental,7.7,9,4,9,1,Familia/Amigos,3,1
+67,F,Medio,6.8,6,1,15,0,Medico,9,1
+52,F,Medio,6.8,6,4,3,1,Medico,8,1
+40,F,Superior,8.0,0,8,4,1,Redes Sociais,9,0
+34,F,Medio,6.6,8,9,12,1,Redes Sociais,5,0
+43,M,Medio,10.6,7,0,1,1,Familia/Amigos,0,1
+25,F,Medio,8.1,3,9,0,0,Google,8,1
+46,F,Fundamental,6.6,9,4,8,0,Medico,5,1
+43,F,Fundamental,10.0,10,5,13,0,Google,3,1
+27,M,Superior,7.3,4,10,0,0,Medico,3,0
+43,F,Medio,3.5,1,6,12,0,Google,2,0
+51,M,Fundamental,2.5,8,8,14,0,Redes Sociais,6,1
+68,F,Superior,1.8,5,5,3,1,Medico,2,0
+58,F,Medio,10.8,2,4,1,1,Redes Sociais,1,1
+24,M,Medio,8.5,6,6,10,0,Google,9,1
+21,F,Medio,11.2,8,0,3,0,Redes Sociais,7,1
+70,M,Medio,7.2,2,10,7,1,Medico,3,0
+67,M,Medio,5.7,1,4,7,0,Google,7,0
+62,F,Fundamental,0.7,6,1,14,0,Medico,0,1
+28,M,Superior,8.1,6,3,10,0,Familia/Amigos,4,1
+46,F,Superior,7.0,3,6,11,1,Redes Sociais,8,1
+53,F,Superior,11.9,10,4,8,1,Google,0,0
+42,M,Superior,2.9,8,5,12,0,Medico,10,1
+38,M,Medio,6.4,7,1,14,1,Familia/Amigos,3,1
+53,M,Superior,7.8,0,2,10,1,Google,5,1
+27,M,Medio,7.7,0,6,14,1,Medico,9,0
+54,F,Medio,6.7,4,10,11,1,Redes Sociais,7,1
+26,F,Medio,9.3,5,1,4,1,Familia/Amigos,2,0
+41,M,Fundamental,2.5,2,5,6,0,Medico,4,0
+52,F,Medio,8.7,8,4,2,0,Medico,6,1
+66,F,Superior,7.4,9,9,9,1,Familia/Amigos,0,1
+52,F,Medio,10.8,5,0,3,1,Medico,6,0
+65,F,Fundamental,10.2,3,10,9,1,Medico,10,1
+53,M,Medio,3.8,6,9,8,1,Redes Sociais,7,0
+35,M,Superior,3.3,7,10,9,1,Familia/Amigos,7,0
+66,F,Medio,11.8,8,3,9,0,Google,8,1
+56,M,Superior,6.3,10,10,13,1,Familia/Amigos,5,0
+49,M,Fundamental,10.9,5,1,11,1,Redes Sociais,5,1
+41,M,Medio,2.0,5,3,0,1,Medico,1,0
+40,F,Medio,7.7,7,0,1,1,Familia/Amigos,2,1
+49,F,Superior,9.7,4,1,15,1,Google,3,0
+54,F,Medio,11.4,2,7,4,0,Google,3,1
+29,M,Fundamental,4.0,2,5,2,1,Redes Sociais,7,0
+66,F,Fundamental,8.7,5,1,1,0,Google,0,1
+30,F,Fundamental,6.5,1,5,0,1,Medico,9,1
+40,M,Medio,0.7,5,9,9,1,Medico,3,0
+42,F,Medio,8.3,5,8,2,0,Google,10,1
+52,F,Medio,8.3,7,6,0,1,Redes Sociais,10,1
+58,M,Medio,11.2,6,8,11,1,Redes Sociais,10,1
+47,M,Medio,6.0,7,4,0,1,Familia/Amigos,3,0
+34,M,Fundamental,2.8,8,6,11,0,Google,0,1
+66,F,Fundamental,0.5,5,10,0,1,Google,2,0
+37,F,Superior,5.0,2,6,7,1,Medico,4,0
+65,F,Medio,3.6,9,2,14,1,Medico,5,0
+42,M,Superior,9.1,2,6,2,0,Google,8,1
+39,M,Superior,4.3,10,0,10,1,Redes Sociais,8,0
+30,F,Medio,11.4,0,8,0,1,Familia/Amigos,8,0
+36,F,Superior,11.5,10,9,6,0,Familia/Amigos,10,1
+66,M,Medio,7.5,4,5,9,0,Medico,0,0
+53,M,Superior,11.1,3,4,2,0,Familia/Amigos,8,0
+29,M,Fundamental,9.1,8,6,7,1,Google,7,0
+58,M,Fundamental,6.6,8,4,3,1,Medico,1,1
+36,F,Superior,2.2,4,9,3,1,Familia/Amigos,10,0
+29,M,Superior,5.5,9,4,4,0,Redes Sociais,0,1
+26,F,Superior,6.7,3,10,5,1,Medico,0,0
+24,F,Fundamental,10.4,6,9,6,0,Google,5,1
+45,F,Medio,5.8,5,10,13,0,Google,8,0
+31,M,Superior,10.8,3,6,13,1,Redes Sociais,6,0
+48,M,Medio,8.1,9,9,3,0,Google,4,1
+69,M,Superior,1.6,1,6,15,1,Familia/Amigos,10,1
+36,M,Superior,11.9,0,10,7,0,Medico,1,1
+64,F,Medio,6.3,3,2,12,1,Google,0,1
+33,M,Medio,4.7,3,2,5,1,Google,1,1
+70,M,Medio,7.9,0,9,13,1,Google,0,0
+22,F,Medio,1.3,5,2,0,0,Google,2,1
+52,M,Superior,7.6,3,5,0,0,Redes Sociais,5,0
+29,F,Medio,6.0,0,5,8,1,Familia/Amigos,7,1
+42,F,Superior,4.9,0,2,9,0,Familia/Amigos,2,1
+69,F,Fundamental,11.4,0,2,5,1,Redes Sociais,9,1
+38,F,Superior,6.3,7,7,15,1,Familia/Amigos,8,0
+53,F,Medio,2.6,9,7,15,0,Redes Sociais,9,1
+70,F,Fundamental,5.5,7,6,9,0,Redes Sociais,4,1
+40,F,Fundamental,11.0,1,9,7,1,Google,6,0
+33,F,Superior,2.1,10,3,12,1,Google,7,1
+56,M,Superior,2.6,6,3,6,1,Google,2,0
+62,M,Superior,0.2,7,2,11,1,Google,1,0
+70,M,Fundamental,0.2,7,4,5,1,Google,1,0
+59,M,Fundamental,10.0,10,2,15,0,Familia/Amigos,4,1
+56,F,Medio,8.8,9,7,3,1,Google,0,0
+31,M,Medio,4.3,10,6,15,1,Medico,1,0
+48,F,Medio,8.4,6,2,6,0,Google,8,1
+22,M,Superior,4.7,4,8,8,0,Medico,6,0
+52,M,Superior,11.4,0,4,13,0,Medico,5,1
+40,M,Superior,11.6,8,8,10,0,Medico,8,1
+46,F,Superior,4.7,6,6,9,1,Google,6,0
+60,M,Medio,10.3,1,6,9,0,Google,10,1
+28,F,Medio,9.3,5,5,13,0,Redes Sociais,4,0
+35,F,Medio,3.7,1,1,6,0,Redes Sociais,8,1
+64,M,Superior,2.8,0,8,0,1,Google,5,0
+29,M,Fundamental,5.5,6,5,9,1,Google,5,1
+26,M,Medio,9.4,1,7,8,1,Google,10,0
+27,F,Fundamental,11.5,1,0,12,0,Redes Sociais,3,1
+61,M,Medio,9.2,10,4,3,1,Medico,0,1
+34,F,Superior,10.3,4,0,14,1,Medico,4,1
+55,F,Superior,7.2,4,9,2,0,Redes Sociais,10,0
+24,M,Medio,10.0,6,10,3,0,Google,8,1
+63,M,Superior,9.4,0,7,3,0,Medico,7,1
+30,F,Superior,4.5,7,7,12,0,Medico,7,0
+57,F,Fundamental,6.6,2,0,9,1,Familia/Amigos,4,1
+59,F,Medio,9.7,3,8,10,1,Familia/Amigos,8,1
+26,M,Medio,0.6,8,1,1,1,Redes Sociais,2,0
+67,F,Fundamental,9.7,3,8,13,1,Google,2,1
+44,M,Superior,2.1,9,0,11,1,Google,0,1
+19,F,Medio,6.2,4,9,13,1,Familia/Amigos,8,1
+22,F,Superior,9.7,6,8,0,1,Familia/Amigos,5,1
+46,M,Medio,3.0,3,3,11,0,Medico,1,1
+54,F,Fundamental,2.9,0,8,9,0,Redes Sociais,7,1
+55,M,Medio,4.8,8,6,11,1,Medico,8,0
+36,M,Fundamental,10.7,3,10,0,0,Medico,8,1
+25,F,Medio,0.0,8,5,12,0,Redes Sociais,1,1
+65,M,Superior,10.8,5,4,13,1,Google,1,1
+62,M,Medio,1.8,0,10,7,1,Familia/Amigos,6,1
+18,F,Medio,11.9,2,8,13,1,Medico,10,1
+39,M,Fundamental,11.5,10,1,1,1,Google,3,1
+69,M,Fundamental,5.9,1,10,11,1,Familia/Amigos,0,0
+34,M,Fundamental,6.2,8,1,9,1,Familia/Amigos,7,1
+24,F,Medio,5.8,0,10,4,1,Medico,1,0
+42,M,Fundamental,7.6,8,8,11,1,Google,2,1
+62,F,Medio,1.1,8,2,15,1,Redes Sociais,4,0
+21,F,Medio,0.4,7,7,3,1,Medico,2,0
+53,M,Medio,0.7,7,10,7,1,Familia/Amigos,6,0
+23,M,Fundamental,5.3,10,8,1,1,Familia/Amigos,6,1
+48,M,Medio,3.3,0,7,9,0,Medico,1,0
+36,F,Superior,7.5,10,3,8,0,Medico,6,1
+61,M,Superior,11.9,7,0,6,0,Medico,10,1
+56,M,Medio,4.6,9,3,14,1,Familia/Amigos,5,1
+44,M,Fundamental,6.9,2,8,12,0,Medico,9,0
+27,M,Superior,5.0,10,1,6,0,Google,8,1
+43,M,Superior,10.2,6,2,0,1,Google,8,1
+36,F,Medio,10.8,10,9,13,0,Redes Sociais,1,1
+56,F,Superior,10.5,0,7,15,1,Medico,6,0
+20,M,Medio,11.7,0,5,11,0,Medico,4,0
+62,M,Medio,0.3,9,7,1,1,Familia/Amigos,5,0
+30,M,Medio,10.1,4,6,3,1,Familia/Amigos,0,0
+67,M,Medio,9.0,4,4,3,1,Redes Sociais,6,0
+45,F,Superior,2.7,7,8,10,1,Medico,5,0
+37,M,Superior,11.5,6,3,13,1,Google,3,1
+45,F,Medio,1.8,7,5,2,0,Redes Sociais,0,1
+25,F,Fundamental,8.2,5,1,6,0,Google,8,1
+58,M,Fundamental,2.7,5,1,11,0,Familia/Amigos,3,1
+56,F,Medio,5.2,1,1,7,1,Redes Sociais,1,0
+18,F,Superior,8.6,5,9,1,1,Medico,7,1
+20,F,Medio,6.8,4,6,15,1,Familia/Amigos,1,0
+30,F,Medio,5.1,2,1,3,0,Familia/Amigos,4,0
+45,M,Superior,3.9,5,1,13,1,Medico,10,0
+66,M,Fundamental,10.1,7,8,15,1,Google,5,1
+42,F,Superior,1.7,8,6,2,1,Google,10,0
+50,M,Fundamental,5.2,0,10,1,1,Google,7,0
+55,M,Superior,10.8,2,2,11,0,Medico,10,1
+70,M,Medio,10.2,2,2,12,1,Redes Sociais,0,1
+23,M,Fundamental,4.8,10,6,13,1,Familia/Amigos,0,1
+61,M,Medio,9.2,7,4,5,0,Google,3,1
+62,F,Medio,9.9,0,9,12,0,Medico,4,0
+49,M,Superior,10.7,4,5,15,1,Redes Sociais,8,1
+62,M,Superior,6.5,2,7,3,1,Google,10,0
+64,M,Medio,2.5,1,8,5,1,Familia/Amigos,6,0
+38,M,Fundamental,3.1,7,0,1,0,Google,6,1
+33,F,Fundamental,3.5,2,2,11,1,Medico,7,0
+38,F,Fundamental,7.1,6,10,3,1,Medico,4,1
+28,F,Medio,0.4,10,6,10,1,Redes Sociais,4,1
+54,F,Superior,7.6,0,5,5,1,Google,0,1
+53,M,Medio,4.4,5,6,13,0,Redes Sociais,8,1
+52,F,Fundamental,3.5,2,7,4,1,Medico,5,0
+36,M,Medio,10.6,7,5,2,0,Google,8,1
+37,M,Superior,5.5,5,2,7,1,Google,2,0
+35,M,Superior,1.1,1,1,6,1,Familia/Amigos,4,0
+64,M,Superior,9.9,5,6,15,1,Familia/Amigos,1,1
+58,M,Medio,0.6,6,10,15,1,Medico,9,0
+66,F,Fundamental,8.7,4,0,2,1,Google,4,1
+31,F,Superior,9.3,2,2,5,1,Medico,7,1
+32,F,Superior,4.2,3,10,3,1,Google,10,0
+48,F,Medio,9.9,3,3,10,1,Google,1,1
+18,M,Superior,6.2,5,0,4,1,Familia/Amigos,7,1
+70,F,Superior,5.6,9,4,10,1,Familia/Amigos,3,0
+20,M,Medio,0.5,0,9,4,0,Google,9,0
+33,F,Superior,3.5,10,2,15,1,Google,9,1
+40,M,Medio,11.2,3,1,6,0,Familia/Amigos,0,1
+28,M,Medio,4.7,9,2,10,1,Redes Sociais,4,0
+29,F,Medio,6.6,3,7,4,0,Medico,0,0
+27,M,Superior,6.4,9,5,10,1,Google,6,0
+49,M,Superior,7.1,0,6,14,1,Google,7,0
+33,F,Superior,0.7,8,5,15,1,Medico,2,1
+25,M,Fundamental,4.3,3,5,2,1,Medico,2,1
+55,F,Superior,8.7,6,2,9,0,Medico,6,1
+29,F,Superior,2.4,2,7,4,0,Redes Sociais,3,0
+41,F,Superior,2.4,9,6,6,0,Google,2,1
+45,M,Superior,0.1,2,6,4,1,Medico,7,0
+70,M,Superior,5.2,7,5,4,1,Medico,2,0
+25,M,Medio,10.6,7,4,8,1,Redes Sociais,6,0
+45,F,Medio,0.6,10,9,14,0,Familia/Amigos,1,1
+53,M,Fundamental,2.3,0,7,2,0,Google,10,1
+43,F,Medio,3.7,9,4,12,1,Google,10,0
+25,F,Medio,8.8,1,8,5,1,Familia/Amigos,0,0
+67,M,Superior,7.7,7,8,0,1,Medico,5,1
+45,F,Medio,5.0,0,0,9,1,Medico,7,0
+45,M,Fundamental,9.1,7,5,4,1,Google,0,0
+54,M,Superior,7.3,7,6,7,0,Medico,9,1
+58,M,Fundamental,10.8,1,2,4,1,Google,8,1
+53,M,Fundamental,9.8,3,6,8,1,Familia/Amigos,2,1
+44,M,Fundamental,3.0,5,10,10,0,Redes Sociais,2,1
+34,F,Fundamental,3.3,10,10,5,1,Google,3,0
+26,F,Fundamental,1.5,8,6,7,0,Familia/Amigos,10,1
+50,F,Medio,4.0,7,10,9,1,Medico,0,0
+70,M,Medio,12.0,7,1,7,0,Medico,8,1
+37,M,Superior,4.9,6,6,12,1,Redes Sociais,10,0
+30,M,Medio,2.6,8,0,2,0,Redes Sociais,2,1
+45,F,Superior,9.1,1,4,6,1,Medico,9,0
+65,M,Fundamental,6.5,2,8,13,1,Google,3,1
+46,F,Medio,1.8,9,6,6,1,Redes Sociais,0,1
+30,F,Superior,4.6,7,6,13,1,Redes Sociais,3,0
+63,M,Fundamental,5.0,5,10,9,1,Redes Sociais,0,0
+52,M,Medio,9.0,9,1,11,0,Google,4,1
+23,F,Medio,0.2,8,7,5,0,Medico,4,1
+35,M,Medio,3.2,9,2,11,0,Google,10,1
+68,F,Fundamental,6.2,3,7,6,1,Medico,6,0
+22,M,Medio,3.2,7,2,13,0,Familia/Amigos,7,0
+64,M,Medio,7.5,9,9,1,1,Google,3,0
+42,F,Fundamental,5.8,2,6,8,1,Google,6,1
+19,M,Superior,4.3,2,1,9,0,Redes Sociais,3,1
+27,F,Superior,11.4,7,3,9,0,Google,2,1
+47,M,Superior,7.6,4,10,0,0,Google,5,1
+67,F,Medio,1.6,2,5,0,1,Redes Sociais,3,1
+62,F,Superior,6.7,9,10,2,0,Familia/Amigos,2,1
+22,M,Medio,9.4,10,8,13,0,Redes Sociais,8,1
+50,F,Medio,8.5,0,4,14,1,Medico,4,1
+18,M,Fundamental,2.1,2,8,2,1,Redes Sociais,6,0
+35,M,Superior,11.7,8,4,0,0,Redes Sociais,5,1
+49,M,Medio,5.4,4,9,11,0,Medico,9,1
+64,F,Medio,1.9,9,7,6,0,Medico,4,1
+66,F,Fundamental,2.2,1,0,3,1,Familia/Amigos,6,0
+28,M,Superior,1.2,6,6,9,1,Medico,10,0
+38,M,Superior,9.6,1,3,12,0,Redes Sociais,5,1
+43,F,Superior,1.5,3,4,1,0,Google,9,0
+42,M,Medio,1.5,6,5,9,1,Google,1,0
+39,M,Fundamental,10.2,3,4,4,1,Medico,2,1
+44,F,Medio,4.1,6,0,5,0,Redes Sociais,1,1
+66,M,Medio,0.4,6,8,8,1,Google,2,1
+30,F,Fundamental,0.6,0,1,3,0,Google,0,1
+50,M,Superior,1.7,5,8,1,0,Redes Sociais,7,1
+51,F,Superior,2.6,8,9,4,1,Redes Sociais,5,1
+58,M,Superior,8.0,1,1,2,1,Familia/Amigos,1,0
+52,M,Superior,1.9,2,8,1,1,Google,7,0
+18,F,Superior,1.4,9,5,11,1,Google,5,0
+38,M,Medio,9.2,4,10,0,1,Familia/Amigos,6,0
+65,F,Medio,8.1,8,8,9,1,Redes Sociais,10,1
+23,M,Superior,5.2,3,5,1,1,Google,0,0
+45,F,Fundamental,6.6,0,5,5,1,Medico,6,0
+34,F,Superior,3.7,3,10,7,1,Redes Sociais,2,0
+22,F,Medio,5.8,5,1,12,0,Google,10,1
+48,F,Medio,6.1,4,7,2,1,Redes Sociais,7,0
+22,M,Superior,4.6,0,2,10,1,Google,5,0
+55,M,Superior,10.9,3,6,14,1,Medico,3,1
+20,F,Superior,0.2,5,4,8,0,Redes Sociais,10,0
+70,F,Fundamental,9.4,9,2,14,1,Medico,7,1
+40,F,Superior,1.5,9,0,11,1,Google,8,0
+54,M,Medio,9.6,3,7,8,0,Google,9,1
+70,M,Medio,7.4,8,2,1,1,Google,1,1
+54,M,Medio,10.1,4,1,7,0,Redes Sociais,5,1
+27,M,Medio,1.2,7,0,9,0,Redes Sociais,4,1
+27,F,Medio,6.7,8,3,10,1,Redes Sociais,4,0
+36,F,Superior,6.0,9,7,11,1,Medico,9,0
+34,F,Superior,8.5,4,2,4,1,Medico,10,0
+38,M,Medio,6.4,5,0,3,0,Google,2,0
+31,M,Fundamental,6.5,0,3,9,1,Familia/Amigos,7,1
+26,M,Superior,5.2,10,8,4,0,Redes Sociais,7,1
+63,F,Superior,3.7,6,0,3,0,Redes Sociais,4,1
+18,F,Superior,5.8,3,10,15,0,Google,7,0
+68,M,Fundamental,1.4,10,1,7,1,Google,9,1
+62,F,Fundamental,11.5,1,8,3,1,Google,7,1
+30,M,Medio,8.6,4,1,12,1,Medico,2,0
+21,M,Fundamental,11.4,2,2,9,1,Medico,1,1
+18,F,Medio,2.7,5,6,11,0,Familia/Amigos,8,0
+66,M,Superior,10.6,7,2,12,1,Medico,1,1
+57,F,Medio,9.7,6,8,13,1,Medico,8,1
+49,M,Fundamental,8.1,2,5,15,1,Medico,3,1
+51,F,Medio,7.5,7,2,5,0,Familia/Amigos,1,0
+45,F,Fundamental,3.8,1,8,1,1,Redes Sociais,9,0
+48,F,Fundamental,9.8,9,0,4,1,Redes Sociais,0,1
+25,M,Medio,6.0,8,9,5,1,Familia/Amigos,3,1
+56,M,Medio,0.9,3,2,4,1,Google,8,0
+43,F,Superior,3.8,0,0,11,0,Redes Sociais,8,0
+51,F,Superior,11.2,7,1,1,1,Medico,3,0
+20,M,Medio,10.2,6,7,13,0,Medico,8,1
+67,M,Medio,11.8,10,6,6,1,Redes Sociais,5,1
+29,M,Superior,7.5,4,1,3,1,Redes Sociais,0,0
+18,F,Medio,3.0,9,1,7,0,Google,9,1
+61,M,Fundamental,2.0,4,8,6,1,Google,5,0
+22,M,Superior,2.2,6,5,6,1,Google,8,0
+47,F,Fundamental,0.2,4,4,8,0,Medico,1,0
+47,M,Medio,4.7,7,9,0,1,Medico,5,0
+34,M,Medio,2.3,10,5,9,0,Medico,1,0
+65,M,Medio,4.9,5,8,5,1,Google,3,0
+64,F,Medio,11.2,4,10,5,1,Redes Sociais,7,0
+40,F,Superior,5.2,8,6,5,1,Google,6,0
+32,F,Fundamental,10.5,10,9,12,1,Medico,10,1
+54,F,Medio,7.3,1,9,11,1,Google,8,0
+38,F,Superior,3.0,0,8,5,1,Familia/Amigos,6,0
+31,F,Medio,4.3,7,3,11,0,Medico,0,1
+19,F,Fundamental,1.0,2,1,9,1,Medico,1,0
+28,M,Superior,4.0,10,7,6,1,Google,5,0
+68,M,Medio,8.1,6,3,13,0,Redes Sociais,6,1
+56,F,Superior,0.9,9,8,9,1,Redes Sociais,2,0
+55,M,Superior,2.5,10,3,5,1,Redes Sociais,8,1
+51,M,Medio,4.6,7,7,0,1,Familia/Amigos,6,1
+55,F,Medio,11.8,5,8,2,0,Redes Sociais,5,1
+67,M,Superior,9.4,9,8,1,0,Redes Sociais,5,0
+51,M,Fundamental,8.8,8,9,5,0,Google,0,1
+35,M,Superior,1.4,6,3,7,1,Medico,4,0
+47,M,Fundamental,9.4,9,0,2,0,Familia/Amigos,9,1
+32,M,Medio,9.4,4,2,9,1,Google,2,0
+44,F,Medio,7.2,7,8,7,0,Medico,6,0
+68,F,Superior,11.9,1,3,7,1,Redes Sociais,9,1
+51,F,Superior,3.9,6,4,4,0,Google,2,1
+69,M,Fundamental,11.3,3,6,7,1,Redes Sociais,4,1
+55,F,Fundamental,11.0,8,4,5,0,Redes Sociais,6,1
+50,M,Superior,0.1,0,3,4,1,Google,2,0
+41,M,Medio,5.4,6,1,8,0,Redes Sociais,9,1
+32,M,Fundamental,11.7,5,1,13,1,Google,1,1
+47,M,Superior,1.2,7,3,6,1,Google,5,1
+59,F,Medio,6.6,4,9,7,0,Google,7,1
+68,F,Superior,11.7,0,9,0,1,Redes Sociais,3,0
+34,M,Medio,6.7,0,8,10,1,Redes Sociais,8,0
+22,F,Medio,2.3,8,7,1,0,Google,7,1
+46,M,Medio,7.0,9,2,7,1,Redes Sociais,6,1
+21,F,Superior,2.5,5,8,11,0,Medico,6,0
+27,F,Medio,6.2,9,4,8,1,Familia/Amigos,2,1
+34,M,Medio,0.9,4,10,3,1,Google,5,0
+27,F,Medio,7.3,0,2,15,0,Redes Sociais,4,0
+34,M,Superior,6.2,5,4,11,1,Medico,0,0
+37,F,Medio,8.9,5,9,15,1,Medico,10,1
+41,M,Fundamental,7.6,2,3,9,1,Google,2,1
+22,M,Superior,6.6,7,7,10,1,Familia/Amigos,0,1
+51,F,Medio,8.3,0,4,9,1,Google,3,0
+23,F,Fundamental,1.7,0,9,13,1,Familia/Amigos,9,0
+70,M,Superior,7.1,5,7,8,0,Google,2,1
+19,F,Medio,2.1,9,8,3,1,Google,10,1
+30,F,Superior,11.1,0,3,9,1,Medico,3,0
+60,M,Medio,0.8,5,6,15,1,Redes Sociais,8,1
+60,M,Superior,5.2,0,1,9,1,Medico,2,0
+65,F,Fundamental,8.3,5,5,9,1,Familia/Amigos,5,1
+28,M,Medio,5.5,2,7,8,1,Familia/Amigos,5,0
+68,M,Superior,1.1,7,6,10,1,Familia/Amigos,6,0
+64,M,Superior,6.6,5,6,6,0,Google,8,1
+40,F,Medio,7.7,10,7,1,1,Redes Sociais,6,1
+33,F,Medio,8.4,0,6,8,1,Redes Sociais,0,0
+48,M,Superior,4.5,4,4,3,0,Medico,7,1
+28,F,Medio,6.8,7,6,7,1,Redes Sociais,4,1
+33,M,Superior,5.4,2,9,13,1,Medico,8,1
+25,F,Superior,8.1,5,2,6,0,Google,9,1
+21,M,Fundamental,7.0,4,4,12,0,Medico,4,1
+57,M,Fundamental,6.3,5,6,14,0,Medico,4,1
+21,F,Superior,3.0,9,8,15,1,Google,1,0
+42,M,Fundamental,0.0,0,1,6,0,Google,10,1
+20,F,Medio,2.1,6,3,7,0,Redes Sociais,2,1
+49,F,Superior,1.4,8,6,0,1,Medico,9,0
+20,M,Medio,5.4,1,0,4,0,Google,8,1
+44,M,Superior,7.3,9,1,1,0,Medico,6,1
+46,F,Medio,2.6,4,8,1,0,Redes Sociais,0,0
+49,M,Medio,11.3,9,9,14,1,Redes Sociais,2,1
+67,M,Fundamental,0.1,3,6,0,1,Redes Sociais,1,0
+68,M,Medio,9.3,5,9,4,0,Redes Sociais,0,1
+36,M,Medio,7.5,5,6,1,1,Google,8,1
+38,M,Medio,4.5,10,5,3,1,Redes Sociais,7,1
+22,F,Superior,0.6,1,2,2,0,Google,4,0
+35,F,Medio,7.5,1,9,2,0,Google,10,0
+45,M,Medio,4.6,3,2,1,0,Redes Sociais,1,1
+59,M,Medio,11.2,0,1,12,1,Medico,0,0
+39,M,Fundamental,6.5,8,10,5,1,Redes Sociais,6,0
+38,F,Medio,11.3,6,5,1,0,Redes Sociais,10,1
+23,M,Fundamental,2.6,6,3,13,1,Google,10,1
+18,F,Fundamental,8.7,2,4,13,0,Medico,1,1
+22,F,Fundamental,7.4,10,2,7,1,Medico,0,1
+58,F,Medio,8.9,2,5,7,1,Familia/Amigos,1,0
+29,M,Superior,2.6,0,10,12,0,Redes Sociais,6,0
+43,F,Medio,8.0,2,2,13,1,Medico,6,1
+63,M,Medio,6.0,2,7,11,0,Google,9,1
+51,F,Medio,8.9,3,8,4,1,Redes Sociais,5,0
+66,M,Fundamental,3.9,3,3,9,0,Redes Sociais,4,1
+31,F,Superior,10.7,2,8,6,1,Medico,2,0
+43,M,Medio,1.0,9,6,3,0,Medico,2,0
+62,F,Medio,9.7,7,2,0,1,Familia/Amigos,10,1
+44,M,Medio,10.3,7,6,10,0,Medico,8,1
+26,M,Fundamental,9.8,0,0,1,1,Medico,3,1
+43,M,Medio,6.2,6,2,9,0,Familia/Amigos,8,1
+64,M,Medio,5.3,10,5,9,1,Redes Sociais,3,1
+39,F,Superior,12.0,1,3,3,0,Google,1,0
+64,F,Fundamental,2.8,0,6,0,0,Medico,3,0
+47,M,Medio,6.6,2,2,14,1,Medico,5,1
+60,F,Medio,8.0,3,0,12,0,Medico,5,1
+65,M,Fundamental,8.4,5,8,7,0,Familia/Amigos,4,1
+34,M,Medio,2.4,9,5,8,1,Google,0,1
+43,F,Superior,7.8,4,7,3,1,Redes Sociais,2,0
+53,M,Superior,9.8,3,2,9,0,Familia/Amigos,4,1
+18,M,Medio,0.6,7,7,2,1,Google,5,0
+25,F,Superior,10.9,10,1,1,1,Medico,0,0
+66,M,Superior,0.4,3,3,4,0,Google,8,1
+52,M,Superior,4.3,9,2,13,1,Familia/Amigos,2,1
+69,M,Fundamental,0.2,1,9,2,1,Redes Sociais,9,0
+32,M,Superior,0.9,2,0,9,1,Medico,2,0
